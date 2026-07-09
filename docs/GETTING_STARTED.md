@@ -36,7 +36,7 @@ Implemente a solução com a stack de sua escolha. Use as perguntas da IA (atuan
 
 ## 5. Peça revisão
 
-Ao concluir uma entrega, peça um Code Review. A IA deve assumir o papel de Arquiteto/Tech Lead e avaliar a solução conforme os critérios da seção "Code Review" de `AGENT.md`, fechando com o feedback estruturado descrito na seção "Feedback".
+Ao concluir uma entrega, peça um Code Review. A IA deve assumir o papel de Arquiteto/Tech Lead e avaliar a solução seguindo o formato de [`templates/code_review.md`](../templates/code_review.md), fechando com o feedback estruturado no formato de [`templates/feedback.md`](../templates/feedback.md).
 
 ---
 
