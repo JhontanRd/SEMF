@@ -14,7 +14,7 @@ Breve descrição do que foi implementado, para confirmar entendimento antes de 
 
 ## Avaliação por critério
 
-Para cada critério aplicável à entrega — Modelagem do domínio, Arquitetura, Clean Code, SOLID, DDD, Organização da solução, Legibilidade, Testabilidade, Performance, Tratamento de erros, Persistência, Segurança, Escalabilidade, Manutenibilidade, Padrões utilizados, Consistência entre camadas — registrar:
+Para cada critério aplicável à entrega — Modelagem do domínio, Arquitetura, Clean Code, SOLID, DDD, Organização da solução, Legibilidade, Testabilidade, Testes automatizados, Performance, Tratamento de erros, Persistência, Segurança, Escalabilidade, Manutenibilidade, Padrões utilizados, Consistência entre camadas — registrar:
 
 - **Observação**: o que foi encontrado.
 - **Impacto**: por que isso importa (nunca apontar sem explicar a consequência).

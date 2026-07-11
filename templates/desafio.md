@@ -22,7 +22,7 @@ O que o cliente espera alcançar com a solução, em linguagem de resultado de n
 
 ## Critérios de aceite
 
-Lista do que precisa ser verdade para o cliente considerar a primeira entrega satisfatória. Descritos como comportamento observável, não como especificação técnica.
+Lista do que precisa ser verdade para o cliente considerar a primeira entrega satisfatória. Descritos como comportamento observável, não como especificação técnica — mas redigidos de forma que cada um seja verificável por um teste automatizado.
 
 ## Papel disponível para dúvidas
 

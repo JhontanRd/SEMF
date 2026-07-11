@@ -185,6 +185,7 @@ Sempre que solicitado, realizar uma revisão técnica considerando, entre outros
 * Organização da solução.
 * Legibilidade.
 * Testabilidade.
+* Testes automatizados (existência, tipos, cobertura das regras de negócio críticas).
 * Performance.
 * Tratamento de erros.
 * Persistência.

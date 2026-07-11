@@ -30,7 +30,23 @@ Leitura honesta do nível atual demonstrado na entrega (ex.: iniciante, intermed
 
 ## Evolução em relação às versões anteriores
 
-Comparação com entregas anteriores do mesmo projeto, se existirem. Na primeira entrega, indicar que servirá de linha de base para comparações futuras.
+Comparação com entregas anteriores do mesmo projeto, se existirem. Na primeira entrega, indicar que servirá de linha de base para comparações futuras. Se houver [`shared/progresso.md`](../shared/progresso.md) disponível no contexto, comparar também com entregas de **outros** projetos, não só do projeto atual.
+
+## Registro para o histórico
+
+Após o feedback acima, gerar um bloco compacto pronto para ser adicionado ao final de [`shared/progresso.md`](../shared/progresso.md), seguindo exatamente este formato:
+
+```
+### [AAAA-MM-DD] — [Nome do projeto/domínio] — [Etapa ou entrega]
+
+- Maturidade técnica: [resumo em 1 linha]
+- Pontos fortes recorrentes: [o que se repete de bom em relação a entradas anteriores, se houver]
+- Pontos de atenção recorrentes: [o que se repete como fragilidade, se houver]
+- Evolução desde a entrada anterior: [o que mudou para melhor ou para pior]
+- Próximos estudos: [1 a 3 itens, objetivos]
+```
+
+Este bloco deve ser curto o suficiente para caber em poucas linhas — o objetivo é rastrear tendência ao longo do tempo, não arquivar a conversa inteira.
 
 ---
 
